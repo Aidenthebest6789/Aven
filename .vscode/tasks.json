@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Aven: Dev",
+      "type": "shell",
+      "command": "npm run tauri dev",
+      "problemMatcher": []
+    },
+    {
+      "label": "Aven: Build",
+      "type": "shell",
+      "command": "npm run tauri build",
+      "problemMatcher": []
+    }
+  ]
+}
