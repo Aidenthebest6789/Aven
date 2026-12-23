@@ -1,6 +1,10 @@
-node_modules/
-dist/
-src-tauri/target/
-*.env
+*.exe
+*.msi
+*.zip
+.env
+.env.*
 *.key
-installer/output/
+*.pem
+*.pfx
+node_modules/
+target/
